@@ -1,11 +1,10 @@
-{
-  "name": "proxy-service",
-  "version": "1.0.0",
-  "description": "A simple proxy service",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo 'No tests specified' && exit 0"
-  },
-  "author": "danyal0",
-  "license": "ISC"
+{  
+  "name": "proxy-service",  
+  "version": "1.0.0",  
+  "type": "module",  
+  "dependencies": {  
+    "express": "^4.17.1",  
+    "cors": "^2.8.5",  
+    "node-fetch": "^2.6.0"  
+  }  
 }
